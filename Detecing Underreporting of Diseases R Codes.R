@@ -25,20 +25,7 @@ Health_Dataset <- read_excel("D:/Data for Research/DOH/Detecting Underreporting/
 #AFP <- complete(AFP)
 #write.csv(AFP,"D:/Data for Research/DOH/Detecting Underreporting/AFP.csv")
 AFP <- read.csv("D:/Data for Research/DOH/Detecting Underreporting/AFP.csv")
-AFP <- ts(AFP$Cases, frequency = 52, start = c(2017,1), end = c(2021, 52))
-
-#Diphtheria
-#Diphtheria <- data.frame(Cases = as.matrix(
-#                      ts(Health_Dataset$Diphtheria, 
-#                         frequency = 52, start = c(2017,1), end = c(2021, 52))), 
-#                  Year = time(
-#                      ts(Health_Dataset$Diphtheria, 
-#                          frequency = 52, start = c(2017,1), end = c(2021, 52))))
-#Diphtheria <- mice(Diphtheria, m = 5, maxit = 50, method = "pmm")
-#Diphtheria <- complete(Diphtheria)
-#write.csv(Diphtheria,"D:/Data for Research/DOH/Detecting Underreporting/Diphtheria.csv")
-Diphtheria <- read.csv("D:/Data for Research/DOH/Detecting Underreporting/Diphtheria.csv")
-Diphtheria <- ts(Diphtheria$Cases, frequency = 52, start = c(2017,1), end = c(2021, 52))
+AFP <- ts(AFP$Cases, frequency = 52, start = c(2020,1), end = c(2021, 52))
 
 #Measles
 #Measles <- data.frame(Cases = as.matrix(
@@ -52,6 +39,7 @@ Diphtheria <- ts(Diphtheria$Cases, frequency = 52, start = c(2017,1), end = c(20
 #write.csv(Measles,"D:/Data for Research/DOH/Detecting Underreporting/Measles.csv")
 Measles <- read.csv("D:/Data for Research/DOH/Detecting Underreporting/Measles.csv")
 Measles <- ts(Measles$Cases, frequency = 52, start = c(2017,1), end = c(2021, 52))
+Measles2 <- ts(Measles$Cases, frequency = 52, start = c(2020,1), end = c(2021, 52))
 
 #Rubella
 #Rubella <- data.frame(Cases = as.matrix(
